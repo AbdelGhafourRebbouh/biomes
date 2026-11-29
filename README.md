@@ -2,7 +2,7 @@
 
 Recorded total: **293**
 
-Updated: 2026-11-28T12:00:00.972895+00:00
+Updated: 2026-11-29T12:13:42.928018+00:00
 
 Installers and distribution ZIPs only. Includes repeat downloads and updates.
 Retired assets retain their highest observed counts. Previously lost downloads cannot be reconstructed.
@@ -22,7 +22,6 @@ Daily increases are observed differences, not exact download dates; the first sn
 
 | Day (UTC) | Total | Observed increase |
 | --- | ---: | ---: |
-| 2026-10-30 | 253 | 1 |
 | 2026-10-31 | 253 | 0 |
 | 2026-11-01 | 254 | 1 |
 | 2026-11-02 | 254 | 0 |
@@ -52,5 +51,6 @@ Daily increases are observed differences, not exact download dates; the first sn
 | 2026-11-26 | 292 | 4 |
 | 2026-11-27 | 292 | 0 |
 | 2026-11-28 | 293 | 1 |
+| 2026-11-29 | 293 | 0 |
 
 Daily snapshots: [daily/](daily/). Asset IDs and history: [downloads.json](downloads.json).
