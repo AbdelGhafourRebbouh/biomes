@@ -1,8 +1,8 @@
 # biomes app downloads
 
-Recorded total: **306**
+Recorded total: **318**
 
-Updated: 2026-12-05T12:16:58.586160+00:00
+Updated: 2026-12-06T12:14:19.496665+00:00
 
 Installers and distribution ZIPs only. Includes repeat downloads and updates.
 Retired assets retain their highest observed counts. Previously lost downloads cannot be reconstructed.
@@ -10,19 +10,18 @@ Daily increases are observed differences, not exact download dates; the first sn
 
 | Version | Recorded downloads |
 | --- | ---: |
-| beta | 30 |
-| v1.0.0-beta | 74 |
-| v1.0.0-beta.2 | 0 |
-| v1.0.0-beta.3 | 1 |
-| v1.0.0-beta.4 | 8 |
-| v1.0.0-beta.5 | 2 |
-| v1.0.0-beta.6 | 2 |
-| v1.0.0-beta.7 | 17 |
-| v1.0.0-beta.8 | 172 |
+| beta | 31 |
+| v1.0.0-beta | 77 |
+| v1.0.0-beta.2 | 1 |
+| v1.0.0-beta.3 | 2 |
+| v1.0.0-beta.4 | 9 |
+| v1.0.0-beta.5 | 3 |
+| v1.0.0-beta.6 | 3 |
+| v1.0.0-beta.7 | 18 |
+| v1.0.0-beta.8 | 174 |
 
 | Day (UTC) | Total | Observed increase |
 | --- | ---: | ---: |
-| 2026-11-05 | 258 | 0 |
 | 2026-11-06 | 259 | 1 |
 | 2026-11-07 | 260 | 1 |
 | 2026-11-08 | 260 | 0 |
@@ -52,5 +51,6 @@ Daily increases are observed differences, not exact download dates; the first sn
 | 2026-12-03 | 298 | 1 |
 | 2026-12-04 | 302 | 4 |
 | 2026-12-05 | 306 | 4 |
+| 2026-12-06 | 318 | 12 |
 
 Daily snapshots: [daily/](daily/). Asset IDs and history: [downloads.json](downloads.json).
